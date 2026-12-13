@@ -1,0 +1,94 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:09:00,802 [    INFO] Validating 65 files
+2026-12-13 04:09:14,013 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:14,066 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:14,344 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:14,462 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:14,580 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:14,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:14,850 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:14,867 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:09:15,031 [    INFO] [1/65] sub-3-20240806/sub-3-20240806_obj-3kjivf_image.nwb: OK
+2026-12-13 04:09:15,155 [    INFO] [2/65] sub-3-20240806/sub-3-20240806_obj-13de6gi_image.nwb: OK
+2026-12-13 04:09:15,201 [    INFO] [3/65] sub-3-20240806/sub-3-20240806_obj-1brncy6_image.nwb: OK
+2026-12-13 04:09:15,307 [    INFO] [4/65] sub-3-20240806/sub-3-20240806_obj-qviu3j_image.nwb: OK
+2026-12-13 04:09:15,605 [    INFO] [5/65] sub-3-20240806/sub-3-20240806_obj-14cxocc_image.nwb: OK
+2026-12-13 04:09:15,690 [    INFO] [6/65] sub-3-20240806/sub-3-20240806_obj-154faft_image.nwb: OK
+2026-12-13 04:09:15,708 [    INFO] [7/65] sub-3-20240806/sub-3-20240806_obj-xers05_image.nwb: OK
+2026-12-13 04:09:15,733 [    INFO] [8/65] sub-3-20240806/sub-3-20240806_obj-e4er5h_image.nwb: OK
+2026-12-13 04:09:18,146 [    INFO] [9/65] sub-3-20240806/sub-3-20240806_obj-1xnvot7_image.nwb: OK
+2026-12-13 04:09:18,333 [    INFO] [10/65] sub-3-20240806/sub-3-20240806_obj-wkmbqt_image.nwb: OK
+2026-12-13 04:09:18,353 [    INFO] [11/65] sub-3-20240806/sub-3-20240806_obj-6ed2ig_image.nwb: OK
+2026-12-13 04:09:18,392 [    INFO] [12/65] sub-3-20240806/sub-3-20240806_obj-31ar3t_image.nwb: OK
+2026-12-13 04:09:18,737 [    INFO] [13/65] sub-3-20240806/sub-3-20240806_obj-1wxdxgr_image.nwb: OK
+2026-12-13 04:09:18,880 [    INFO] [14/65] sub-3-20240806/sub-3-20240806_obj-19rvyti_image.nwb: OK
+2026-12-13 04:09:19,184 [    INFO] [15/65] sub-3-20240806/sub-3-20240806_obj-1peicxh_image.nwb: OK
+2026-12-13 04:09:19,295 [    INFO] [16/65] sub-3-20240806/sub-3-20240806_obj-1dciju5_image.nwb: OK
+2026-12-13 04:09:21,351 [    INFO] [17/65] sub-3-20240806/sub-3-20240806_obj-tplqut_image.nwb: OK
+2026-12-13 04:09:21,624 [    INFO] [18/65] sub-3-20240806/sub-3-20240806_obj-13c73bg_image.nwb: OK
+2026-12-13 04:09:21,739 [    INFO] [19/65] sub-3-20240806/sub-3-20240806_obj-1pgrchx_image.nwb: OK
+2026-12-13 04:09:21,896 [    INFO] [20/65] sub-3-20240806/sub-3-20240806_obj-ne8akk_image.nwb: OK
+2026-12-13 04:09:21,915 [    INFO] [21/65] sub-3-20240806/sub-3-20240806_obj-1l7lyom_image.nwb: OK
+2026-12-13 04:09:22,027 [    INFO] [22/65] sub-3-20240806/sub-3-20240806_obj-a8irab_image.nwb: OK
+2026-12-13 04:09:22,274 [    INFO] [23/65] sub-3-20240806/sub-3-20240806_obj-id1eo_image.nwb: OK
+2026-12-13 04:09:22,382 [    INFO] [24/65] sub-3-20240806/sub-3-20240806_obj-19bz2r4_image.nwb: OK
+2026-12-13 04:09:24,592 [    INFO] [25/65] sub-3-20240806/sub-3-20240806_obj-wl6qo0_image.nwb: OK
+2026-12-13 04:09:24,708 [    INFO] [26/65] sub-3-20240806/sub-3-20240806_obj-40njp_image.nwb: OK
+2026-12-13 04:09:24,988 [    INFO] [27/65] sub-3-20240806/sub-3-20240806_obj-1osvi8f_image.nwb: OK
+2026-12-13 04:09:25,048 [    INFO] [28/65] sub-3-20240806/sub-3-20240806_obj-kx8f6o_image.nwb: OK
+2026-12-13 04:09:25,231 [    INFO] [29/65] sub-3-20240806/sub-3-20240806_obj-knr0a3_image.nwb: OK
+2026-12-13 04:09:25,369 [    INFO] [30/65] sub-2-20240806/sub-2-20240806_obj-15msaav_image.nwb: OK
+2026-12-13 04:09:25,557 [    INFO] [31/65] sub-2-20240806/sub-2-20240806_obj-1ce4vdr_image.nwb: OK
+2026-12-13 04:09:25,740 [    INFO] [32/65] sub-2-20240806/sub-2-20240806_obj-ly6tdf_image.nwb: OK
+2026-12-13 04:09:27,551 [    INFO] [33/65] sub-2-20240806/sub-2-20240806_obj-wj6xyy_image.nwb: OK
+2026-12-13 04:09:27,774 [    INFO] [34/65] sub-2-20240806/sub-2-20240806_obj-1hd73m3_image.nwb: OK
+2026-12-13 04:09:28,206 [    INFO] [35/65] sub-2-20240806/sub-2-20240806_obj-163oqeb_image.nwb: OK
+2026-12-13 04:09:28,282 [    INFO] [36/65] sub-2-20240806/sub-2-20240806_obj-1kajzy_image.nwb: OK
+2026-12-13 04:09:28,474 [    INFO] [37/65] sub-2-20240806/sub-2-20240806_obj-1w1ugdl_image.nwb: OK
+2026-12-13 04:09:28,554 [    INFO] [38/65] sub-2-20240806/sub-2-20240806_obj-lzyx9c_image.nwb: OK
+2026-12-13 04:09:28,694 [    INFO] [39/65] sub-2-20240806/sub-2-20240806_obj-1oqct7b_image.nwb: OK
+2026-12-13 04:09:28,901 [    INFO] [40/65] sub-2-20240806/sub-2-20240806_obj-c47t4k_image.nwb: OK
+2026-12-13 04:09:30,989 [    INFO] [41/65] sub-2-20240806/sub-2-20240806_obj-1pgpvdw_image.nwb: OK
+2026-12-13 04:09:31,261 [    INFO] [42/65] sub-2-20240806/sub-2-20240806_obj-azo94f_image.nwb: OK
+2026-12-13 04:09:31,467 [    INFO] [43/65] sub-2-20240806/sub-2-20240806_obj-17mpz2z_image.nwb: OK
+2026-12-13 04:09:31,553 [    INFO] [44/65] sub-2-20240806/sub-2-20240806_obj-nk2l12_image.nwb: OK
+2026-12-13 04:09:31,598 [    INFO] [45/65] sub-2-20240806/sub-2-20240806_obj-1b57bb_image.nwb: OK
+2026-12-13 04:09:31,839 [    INFO] [46/65] sub-2-20240806/sub-2-20240806_obj-8k0y5s_image.nwb: OK
+2026-12-13 04:09:31,878 [    INFO] [47/65] sub-2-20240806/sub-2-20240806_obj-1rruv98_image.nwb: OK
+2026-12-13 04:09:32,246 [    INFO] [48/65] sub-2-20240806/sub-2-20240806_obj-12ho7cz_image.nwb: OK
+2026-12-13 04:09:34,041 [    INFO] [49/65] sub-2-20240806/sub-2-20240806_obj-1cvkgkq_image.nwb: OK
+2026-12-13 04:09:34,204 [    INFO] [50/65] sub-4-20240806/sub-4-20240806_obj-udn8z_image.nwb: OK
+2026-12-13 04:09:34,602 [    INFO] [51/65] sub-4-20240806/sub-4-20240806_obj-13bysyw_image.nwb: OK
+2026-12-13 04:09:34,781 [    INFO] [52/65] sub-4-20240806/sub-4-20240806_obj-4cvlz9_image.nwb: OK
+2026-12-13 04:09:34,895 [    INFO] [53/65] sub-4-20240806/sub-4-20240806_obj-1ascgst_image.nwb: OK
+2026-12-13 04:09:35,016 [    INFO] [54/65] sub-4-20240806/sub-4-20240806_obj-1453oo_image.nwb: OK
+2026-12-13 04:09:35,211 [    INFO] [55/65] sub-4-20240806/sub-4-20240806_obj-cwtq3u_image.nwb: OK
+2026-12-13 04:09:35,302 [    INFO] [56/65] sub-4-20240806/sub-4-20240806_obj-d65d0j_image.nwb: OK
+2026-12-13 04:09:37,318 [    INFO] [57/65] sub-4-20240806/sub-4-20240806_obj-12ozdmy_image.nwb: OK
+2026-12-13 04:09:37,494 [    INFO] [58/65] sub-4-20240806/sub-4-20240806_obj-kpay7g_image.nwb: OK
+2026-12-13 04:09:37,569 [    INFO] [59/65] sub-4-20240806/sub-4-20240806_obj-9crbta_image.nwb: OK
+2026-12-13 04:09:37,976 [    INFO] [60/65] sub-4-20240806/sub-4-20240806_obj-insd1t_image.nwb: OK
+2026-12-13 04:09:38,046 [    INFO] [61/65] sub-4-20240806/sub-4-20240806_obj-ug01km_image.nwb: OK
+2026-12-13 04:09:38,130 [    INFO] [62/65] sub-4-20240806/sub-4-20240806_obj-6klx1r_image.nwb: OK
+2026-12-13 04:09:38,288 [    INFO] [63/65] sub-4-20240806/sub-4-20240806_obj-1owpokk_image.nwb: OK
+2026-12-13 04:09:38,446 [    INFO] [64/65] sub-4-20240806/sub-4-20240806_obj-122mnth_image.nwb: OK
+2026-12-13 04:09:40,293 [    INFO] [65/65] sub-4-20240806/sub-4-20240806_obj-1egbhxh_image.nwb: OK
+2026-12-13 04:09:41,387 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 65
+By severity:
+  INFO: 65
+By validator:
+  dandi: 65
+By standard:
+  DANDI-LAYOUT: 65
+2026-12-13 04:09:41,388 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.08.58Z-4176.log
+2026-12-13 04:09:42,107 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.09.42Z-19898.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
